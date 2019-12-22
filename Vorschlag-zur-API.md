@@ -1,30 +1,57 @@
 
-1. `/api/v1/get-auth-token`
-    * GET:
-        - in: username and password (or email and password?)
-        - out:
-            - `401` if wrong credentials
-            - `200` with token for authentication if successful
-
 # User Resource
 
-2. `/api/v1/users`
-    * POST:
-        - in: username, pasword, email
-        - out: 
-            - `403` if username or email already taken
-            - `201` if successful
-3. `api/v1/users/<username>`
-    * DELETE: (?)
+Three levels of permission (for now):
+- everyone accessing our website (\*)
+- every user that is logged in (\*\*)
+- only the user that is owner of a file (\*\*\*)
+
+1. `/api/v1/users`
+    * GET (\*\*): (with query parameter e. g. `/api/v1/users?search=tommy` for search, think about pagination)
         - in: username, auth_token
         - out:
-            - `401` if wrong credentials
-            - `204` else
+            - `200` with list if users (email, username) if auth_token is valid
+            - `401` else
+    * POST (\*):
+        - in: username, password, email
+        - out: 
+            - `201` with username and/or user location if successful
+            - `403` if username or email already taken
+2. `api/v1/users/<username>`
+    * GET (\*\*): (for getting auth\_token)
+        - in: username, password
+        - out:
+            - `200` with auth_token if credentials are valid
+            - `404` if user does not exist
+            - `401` else
+    * DELETE (\*\*): (?)
+        - in: username, auth_token
+        - out:
+            - `204` if auth_token is valid
+            - `404` if username does not exist
+            - `401` else
 
 # File Resource
 
-4. `/api/v1/users/<username>/files`
-    * POST:
+3. `/api/v1/users/<username>/files`
+    * POST (\*\*\*):
+        - in: username, auth_token, file path, file name, file
+        - out:
+            - `201` (file id) if username in route matches user that is trying to post and auth_token is valid
+            - `405` if right user and right credentials but filename already exist in that folder
+            - `401` else
+
+4. `/api/v1/users/<username>/files/<file_id>`
+    * GET (\*\*):
         - in: username, auth_token
         - out:
-            - `401` if username matches the 
+            - `200` with file if auth_token is valid
+            - `404` if username or file_id do not exist
+            - `401` else
+    * DELETE (\*\*\*):
+        - in: username, auth_token
+        - out:
+            - `204` if username in route matches user that is trying to delete and auth_token is valid
+            - `404` if username or file_id do not exist
+            - `401` else
+

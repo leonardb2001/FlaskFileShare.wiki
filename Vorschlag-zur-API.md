@@ -6,4 +6,10 @@
 2. `/api/v1/get-auth-token`
     * GET:
         - in: username and password (or email and password?)
-        - out: `200` with token for authentication
+        - out: `401` if wrong credentials; `200` with token for authentication if successful
+
+# User Resource
+
+3. `api/v1/users/<username>`
+    * GET:
+        

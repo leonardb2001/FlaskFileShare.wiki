@@ -6,11 +6,13 @@ Three levels of permission (for now):
 - every user that is logged in (\*\*)
 - only the user that is owner of a file (\*\*\*)
 
+This API grants every user reading access to all resources of all users and writing (and deleting) access to only the resource owner.
+
 1. `/api/v1/users`
     * GET (\*\*): (with query parameter e. g. `/api/v1/users?search=tommy` for search, think about pagination)
         - in: username, auth_token
         - out:
-            - `200` with list if users (email, username) if auth_token is valid
+            - `200` with JSON list if users (email, username) if auth_token is valid
             - `401` else
     * POST (\*):
         - in: username, password, email
@@ -21,7 +23,7 @@ Three levels of permission (for now):
     * GET (\*\*): (for getting auth\_token)
         - in: username, password
         - out:
-            - `200` with auth_token if credentials are valid
+            - `200` with JSON auth_token if credentials are valid
             - `404` if user does not exist
             - `401` else
     * DELETE (\*\*): (?)
@@ -34,11 +36,18 @@ Three levels of permission (for now):
 # File Resource
 
 3. `/api/v1/users/<username>/files`
+    * GET (\*\*):
+        - in: username, auth_token
+        - out:
+            - `200` with JSON directory structure if auth_token is valid
+            - `404` if username does not exist
+            - `401` else
     * POST (\*\*\*):
         - in: username, auth_token, file path, file name, file
         - out:
-            - `201` (file id) if username in route matches user that is trying to post and auth_token is valid
-            - `405` if right user and right credentials but filename already exist in that folder
+            - `201` with file id if username in route matches user that is trying to post and auth_token is valid
+            - `404` if username does not exist
+            - `405` if right user and right credentials but filename already exist in that folder (or file is too big)
             - `401` else
 
 4. `/api/v1/users/<username>/files/<file_id>`

@@ -1,12 +1,12 @@
 
-# User Resource
-
 Three levels of permission (for now):
 - everyone accessing our website (\*)
 - every user that is logged in (\*\*)
 - only the user that is owner of a file (\*\*\*)
 
 This API grants every user reading access to all resources of all users and writing (and deleting) access to only the resource owner.
+
+# User Resource
 
 1. `/api/v1/users`
     * GET (\*\*): (with query parameter e. g. `/api/v1/users?search=tommy` for search, think about pagination)

@@ -27,7 +27,7 @@ This API grants every user reading access to all resources of all users and writ
             - `404` if user does not exist
             - `401` else
     * DELETE (\*\*): (?)
-        - in: username, auth_token
+        - in: username, password
         - out:
             - `204` if auth_token is valid
             - `404` if username does not exist

@@ -6,9 +6,18 @@ Three levels of permission (for now):
 
 This API grants every user reading access to all resources of all users and writing (and deleting) access to only the resource owner.
 
+# Authentication
+1. `/api/v1/auth_token`
+    * GET (\*\*): (for getting auth\_token)
+        - in: username, password
+        - out:
+            - `200` with JSON auth_token if credentials are valid
+            - `404` if user does not exist
+            - `401` else
+
 # User Resource
 
-1. `/api/v1/users`
+2. `/api/v1/users`
     * GET (\*\*): (with query parameter e. g. `/api/v1/users?search=tommy` for search, think about pagination)
         - in: username, auth_token
         - out:
@@ -19,13 +28,7 @@ This API grants every user reading access to all resources of all users and writ
         - out: 
             - `201` with username and/or user location if successful
             - `403` if username or email already taken
-2. `api/v1/users/<username>`
-    * GET (\*\*): (for getting auth\_token)
-        - in: username, password
-        - out:
-            - `200` with JSON auth_token if credentials are valid
-            - `404` if user does not exist
-            - `401` else
+3. `api/v1/users/<username>`
     * DELETE (\*\*): (?)
         - in: username, password
         - out:
@@ -35,7 +38,7 @@ This API grants every user reading access to all resources of all users and writ
 
 # File Resource
 
-3. `/api/v1/users/<username>/files`
+4. `/api/v1/users/<username>/files`
     * GET (\*\*):
         - in: username, auth_token
         - out:
@@ -50,7 +53,7 @@ This API grants every user reading access to all resources of all users and writ
             - `405` if right user and right credentials but filename already exist in that folder (or file is too big)
             - `401` else
 
-4. `/api/v1/users/<username>/files/<file_id>`
+5. `/api/v1/users/<username>/files/<file_id>`
     * GET (\*\*):
         - in: username, auth_token
         - out:

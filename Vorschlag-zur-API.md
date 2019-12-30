@@ -64,3 +64,23 @@ This API grants every user reading access to all resources of all users and writ
             - `404` if username or file_id do not exist
             - `401` else
 
+----
+
+## Status Codes
+GET
+- `200`: OK
+- `401`: unauthorized
+- `404`: not found
+
+POST
+- `201`: created
+- `401`: unauthorized
+- `403`: forbidden
+- `404`: not found
+- `405`: method not allowed
+
+DELETE
+- `204`: successful (but no content)
+- `401`: unauthorized
+- `404`: not found
+

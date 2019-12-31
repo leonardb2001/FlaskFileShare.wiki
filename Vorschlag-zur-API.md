@@ -50,7 +50,6 @@ This API grants every user reading access to all resources of all users and writ
         - out:
             - `201` with file id if username in route matches user that is trying to post and auth_token is valid
             - `404` if username does not exist
-            - `405` if right user and right credentials but filename already exist in that folder (or file is too big)
             - `401` else
 
 5. `/api/v1/users/<user-id>/files/<file_id>` OR `/api/v1/users/<username>/files/<file_id>`
@@ -80,7 +79,6 @@ POST
 - `401`: unauthorized
 - `403`: forbidden
 - `404`: not found
-- `405`: method not allowed
 
 DELETE
 - `204`: successful (but no content)

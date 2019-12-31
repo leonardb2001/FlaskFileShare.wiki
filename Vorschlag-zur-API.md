@@ -18,7 +18,7 @@ This API grants every user reading access to all resources of all users and writ
 # User Resource
 
 2. `/api/v1/users`
-    * GET (\*\*): (with query parameter e. g. `/api/v1/users?search=tommy` for search, think about pagination)
+    * GET (\*\*): (with query parameter e. g. `/api/v1/users?username=tommy&email=tommy@gmail.com&user-id=9e32f25dab6c4d7f8bd54a4bfba9ccd9` for search, think about pagination)
         - in: username, auth_token
         - out:
             - `200` with JSON list if users (email, username) if auth_token is valid
@@ -28,11 +28,11 @@ This API grants every user reading access to all resources of all users and writ
         - out: 
             - `201` with username and/or user location if successful
             - `403` if username or email already taken
-3. `api/v1/users/<username>`
+3. `api/v1/users/<user-id>` OR `api/v1/users/<username>`
     * DELETE (\*\*): (?)
-        - in: username, password
+        - in: user-id/username, password
         - out:
-            - `204` if auth_token is valid
+            - `200` if auth_token is valid
             - `404` if username does not exist
             - `401` else
 
@@ -53,7 +53,7 @@ This API grants every user reading access to all resources of all users and writ
             - `405` if right user and right credentials but filename already exist in that folder (or file is too big)
             - `401` else
 
-5. `/api/v1/users/<username>/files/<file_id>`
+5. `/api/v1/users/<user-id>/files/<file_id>` OR `/api/v1/users/<username>/files/<file_id>`
     * GET (\*\*):
         - in: username, auth_token
         - out:

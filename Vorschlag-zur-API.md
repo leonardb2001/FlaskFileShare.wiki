@@ -19,7 +19,7 @@ This API grants every user reading access to all resources of all users and writ
 
 2. `/api/v1/users`
     * GET (\*\*): (with query parameter e. g. `/api/v1/users?username=tommy&email=tommy@gmail.com&user-id=9e32f25dab6c4d7f8bd54a4bfba9ccd9` for search, think about pagination)
-        - in: username, auth_token
+        - in: userid/username?, auth_token
         - out:
             - `200` with JSON list if users (email, username) if auth_token is valid
             - `401` else
@@ -28,11 +28,11 @@ This API grants every user reading access to all resources of all users and writ
         - out: 
             - `201` with userid
             - `403` if username or email already taken
-3. `api/v1/users/<user-id>`
+3. `api/v1/users/<userid>`
     * DELETE (\*\*): (?)
         - in: userid, password
         - out:
-            - `204` if auth_token is valid
+            - `204` if password is valid for userid
             - `404` if username does not exist
             - `401` else
 
@@ -40,13 +40,13 @@ This API grants every user reading access to all resources of all users and writ
 
 4. `/api/v1/users/<user-id>/files`
     * GET (\*\*):
-        - in: userid, auth_token
+        - in: auth_token
         - out:
             - `200` with JSON directory structure if auth_token is valid
             - `404` if username does not exist
             - `401` else
     * POST (\*\*\*):
-        - in: userid, auth_token, file path, file name, file
+        - in: auth_token, file path, file name, file
         - out:
             - `201` with file id if username in route matches user that is trying to post and auth_token is valid
             - `404` if username does not exist
@@ -54,13 +54,13 @@ This API grants every user reading access to all resources of all users and writ
 
 5. `/api/v1/users/<userid>/files/<file_id>`
     * GET (\*\*):
-        - in: userid, auth_token
+        - in: auth_token
         - out:
             - `200` with file if auth_token is valid
             - `404` if userid or file_id do not exist
             - `401` else
     * DELETE (\*\*\*):
-        - in: userid, auth_token
+        - in: auth_token
         - out:
             - `204` if username in route matches user that is trying to delete and auth_token is valid
             - `404` if username or file_id do not exist

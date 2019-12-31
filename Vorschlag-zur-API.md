@@ -38,15 +38,15 @@ This API grants every user reading access to all resources of all users and writ
 
 # File Resource
 
-4. `/api/v1/users/<username>/files`
+4. `/api/v1/users/<user-id>/files` OR `/api/v1/users/<username>/files`
     * GET (\*\*):
-        - in: username, auth_token
+        - in: userid/username, auth_token
         - out:
             - `200` with JSON directory structure if auth_token is valid
             - `404` if username does not exist
             - `401` else
     * POST (\*\*\*):
-        - in: username, auth_token, file path, file name, file
+        - in: userid/username, auth_token, file path, file name, file
         - out:
             - `201` with file id if username in route matches user that is trying to post and auth_token is valid
             - `404` if username does not exist
@@ -54,13 +54,13 @@ This API grants every user reading access to all resources of all users and writ
 
 5. `/api/v1/users/<user-id>/files/<file_id>` OR `/api/v1/users/<username>/files/<file_id>`
     * GET (\*\*):
-        - in: username, auth_token
+        - in: userid/username, auth_token
         - out:
             - `200` with file if auth_token is valid
             - `404` if username or file_id do not exist
             - `401` else
     * DELETE (\*\*\*):
-        - in: username, auth_token
+        - in: userid/username, auth_token
         - out:
             - `204` if username in route matches user that is trying to delete and auth_token is valid
             - `404` if username or file_id do not exist

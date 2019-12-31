@@ -32,7 +32,7 @@ This API grants every user reading access to all resources of all users and writ
     * DELETE (\*\*): (?)
         - in: userid, password
         - out:
-            - `200` if auth_token is valid
+            - `204` if auth_token is valid
             - `404` if username does not exist
             - `401` else
 

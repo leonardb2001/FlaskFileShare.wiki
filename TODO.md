@@ -4,7 +4,7 @@
 - deal with email confirmation?
 
 # API
-- create routes with flask for API
+- create [routes](https://github.com/leonardb2001/FlaskFileShare/wiki/Vorschlag-zur-API) with flask for API
 - implement functions for checking permissions (reading route parameter and request headers of requests)
 - make input and output data into the right form
 - use functions from database group

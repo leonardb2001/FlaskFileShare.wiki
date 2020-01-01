@@ -1,0 +1,30 @@
+# Security
+- implement user authentication with JWT (JSON Web Token)
+- create https connections
+- deal with email confirmation?
+
+# API
+- create routes with flask for API
+- implement functions for checking permissions (reading route parameter and request headers of requests)
+- return appropriate http status codes
+
+# Database
+- create methods for:
+    - searching user database
+    - creating a new user
+    - deleting a user
+    - get all files from user
+    - adding a file
+    - deleting a file
+
+# Frontend
+- create plan of different frontend routes
+- create components for:
+    - login
+    - profile
+    - user search
+    - file view
+    - uploading new files
+    - registering
+    - ...
+- make redux-resource "pipeline" work

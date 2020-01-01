@@ -1,5 +1,5 @@
 # Security
-- implement user authentication with JWT (JSON Web Token)
+- implement user authentication with [JWT](https://jwt.io/) (JSON Web Token)
 - create https connections
 - deal with email confirmation?
 

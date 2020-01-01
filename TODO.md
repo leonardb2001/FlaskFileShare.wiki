@@ -12,7 +12,7 @@
 
 # Database
 - create documentation about columns of user/file table (which user/file properties exist?)
-- create methods for:
+- create methods (without defining flask routes) for:
     - searching user database
     - creating a new user
     - deleting a user

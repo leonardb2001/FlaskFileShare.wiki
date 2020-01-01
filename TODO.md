@@ -1,7 +1,13 @@
+# Maintenance
+- automate installation of backend dependencies (e. g. with requirements.txt)
+
 # Security
-- implement user authentication with [JWT](https://jwt.io/) (JSON Web Token)
-- create https connections
-- deal with email confirmation?
+- use library for hashing and salting passwords
+- use library for verifying login passwords
+- implement auth_token system with [JWT](https://jwt.io/) (JSON Web Token)
+    - issue new JWTs
+    - verify JWTs
+- deal with email confirmation
 
 # API
 - create [routes](https://github.com/leonardb2001/FlaskFileShare/wiki/Vorschlag-zur-API) with flask for API

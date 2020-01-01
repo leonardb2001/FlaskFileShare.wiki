@@ -1,3 +1,4 @@
+The API should be RESTful (python flask tutorial: [here](https://blog.miguelgrinberg.com/post/designing-a-restful-api-with-python-and-flask)).
 
 Three levels of permission (for now):
 - everyone accessing our website (\*)

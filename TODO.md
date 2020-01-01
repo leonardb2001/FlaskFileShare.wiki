@@ -11,6 +11,7 @@
 - return appropriate http status codes
 
 # Database
+- create documentation about columns of user/file-table (which user/file properties exist?)
 - create methods for:
     - searching user database
     - creating a new user

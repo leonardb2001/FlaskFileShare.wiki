@@ -7,7 +7,7 @@
 - create [routes](https://github.com/leonardb2001/FlaskFileShare/wiki/Vorschlag-zur-API) with flask for API
 - implement functions for checking permissions (reading route parameter and request headers of requests)
 - make input and output data into the right form
-- use functions from database group
+- use functions from database and security group
 - return appropriate http status codes
 
 # Database

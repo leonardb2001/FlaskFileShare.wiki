@@ -1,5 +1,6 @@
 # Maintenance
 - automate installation of backend dependencies (e. g. with requirements.txt)
+- write new instructions in `backend/README.md`
 
 # Security
 - use library for hashing and salting passwords

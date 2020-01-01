@@ -22,7 +22,7 @@
 
 # Frontend
 - create plan of different frontend routes
-- create components for:
+- create components with [MaterialUI](https://material-ui.com/) for:
     - login
     - profile
     - user search

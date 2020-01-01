@@ -8,10 +8,10 @@
 - implement functions for checking permissions (reading route parameter and request headers of requests)
 - make input and output data into the right form
 - use functions from database and security group
-- return appropriate http status codes
+- return appropriate [http status codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
 
 # Database
-- create documentation about columns of user/file-table (which user/file properties exist?)
+- create documentation about columns of user/file table (which user/file properties exist?)
 - create methods for:
     - searching user database
     - creating a new user

@@ -6,6 +6,8 @@
 # API
 - create routes with flask for API
 - implement functions for checking permissions (reading route parameter and request headers of requests)
+- make input and output data into the right form
+- use functions from database group
 - return appropriate http status codes
 
 # Database

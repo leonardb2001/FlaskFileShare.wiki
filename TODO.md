@@ -39,3 +39,4 @@
     - registering
     - ...
 - make redux-resource "pipeline" work
+- how to display files (.pdf, .mp4, ...)?

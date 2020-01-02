@@ -19,7 +19,7 @@ This API grants every user reading access to all resources of all users and writ
 # User Resource
 
 2. `/api/v1/users`
-    * GET (\*\*): (with query parameter e. g. `/api/v1/users?username=tommy&email=tommy@gmail.com&user-id=9e32f25dab6c4d7f8bd54a4bfba9ccd9` for search, think about pagination)
+    * GET (\*\*): (with query parameter e. g. `/api/v1/users?username=tommy&email=tommy@gmail.com&userid=9e32f25dab6c4d7f8bd54a4bfba9ccd9` for search, think about pagination)
         - in: userid/username?, auth_token
         - out:
             - `200` with JSON list if users (email, username) if auth_token is valid

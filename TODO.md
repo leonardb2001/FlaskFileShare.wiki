@@ -1,7 +1,8 @@
 # Maintenance
 - automate installation of backend dependencies (e. g. with requirements.txt)
 - write new instructions in `backend/README.md`
-- find a better name for our project
+- find a better name for our project :)
+- create repo-badges
 
 # Security
 - use library for hashing and salting passwords

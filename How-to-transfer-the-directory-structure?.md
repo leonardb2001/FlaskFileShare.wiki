@@ -3,9 +3,9 @@
 
     [
         {
-            "id": "<id>",
+            "id": "<id>",                    /* automatically generated random string */
             "name": "<name>",
-            "path": "<path>",
+            "path": "<path>",                /* = parent folder path */
             "type": "<'d'|'f'>",             /* 'd' for directory, 'f' for file */
             "children": ["<id>", ...]        /* not necessary if type is "file" */
         },
@@ -27,13 +27,13 @@ The tree:
         {
             "id": "8wb302bsn28lsi20",
             "name": "Hinweise.pdf",
-            "path": "Hinweise.pdf",
+            "path": "",
             "type": "f"
         },
         {
             "id": "n9an3l2kd8sna92n",
             "name": "Mitschnitte",
-            "path": Mitschnitte",
+            "path": "",
             "type": "d",
             "children": [
                 "9aw211j9abbslwei",
@@ -43,13 +43,13 @@ The tree:
         {
             "id": "9aw211j9abbslwei",
             "name": "Vorlesung1.mp4",
-            "path": "Mitschnitte/Vorlesung1.mp4",
+            "path": "Mitschnitte/",
             "type": "f"
         },
         {
             "id": "0anvhd73g1dssu50",
             "name": "Vorlesung2.mp4",
-            "path": "Mitschnitte/Vorlesung2.mp4",
+            "path": "Mitschnitte/",
             "type": "f"
         }
     ]

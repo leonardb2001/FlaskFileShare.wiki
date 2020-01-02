@@ -3,11 +3,11 @@
 
     [
         {
-            "id": "<id>",                    /* automatically generated random string */
+            "id": "<id>",                   /* automatically generated random string */
             "name": "<name>",
-            "path": "<path>",                /* = parent folder path */
-            "type": "<'d'|'f'>",             /* 'd' for directory, 'f' for file */
-            "children": ["<id>", ...]        /* not necessary if type is "file" */
+            "path": "<path>",               /* = parent folder path */
+            "type": "<'d'|'f'>",            /* 'd' for directory, 'f' for file */
+            "children": ["<id>", ...]       /* not necessary if type is "file" */
         },
         ...
     ]

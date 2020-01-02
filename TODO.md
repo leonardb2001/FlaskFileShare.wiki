@@ -9,6 +9,7 @@
 - implement auth_token system with [JWT](https://jwt.io/) (JSON Web Token)
     - issue new JWTs
     - verify JWTs
+- make sure, [SQL-injections](https://www.w3schools.com/sql/sql_injection.asp) via route parameters are not possible
 - deal with email confirmation
 
 # API

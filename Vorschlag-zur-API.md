@@ -47,7 +47,7 @@ This API grants every user reading access to all resources of all users and writ
             - `404` if username does not exist
             - `401` else
     * POST (\*\*\*):
-        - in: auth_token, file path, file name, file
+        - in: auth_token, path, name, type (file or directory), (optionally) file binary
         - out:
             - `201` with file id if username in route matches user that is trying to post and auth_token is valid
             - `404` if username does not exist

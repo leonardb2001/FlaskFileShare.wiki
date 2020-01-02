@@ -43,7 +43,7 @@ This API grants every user reading access to all resources of all users and writ
     * GET (\*\*):
         - in: auth_token
         - out:
-            - `200` with JSON directory structure if auth_token is valid
+            - `200` with JSON [directory structure](https://github.com/leonardb2001/FlaskFileShare/wiki/How-to-transfer-the-directory-structure%3F) if auth_token is valid
             - `404` if username does not exist
             - `401` else
     * POST (\*\*\*):

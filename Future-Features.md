@@ -1,0 +1,4 @@
+- profile pictures/avatars
+- groups (e. g. for one particular class, for one particular study program)
+- access permissions to files and sharing files with a group of people
+- use OAuth system of TU Dresden (ZIH-Login)

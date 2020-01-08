@@ -8,7 +8,7 @@ Three levels of permission (for now):
 This API grants every user reading access to all resources of all users and writing (and deleting) access to only the resource owner.
 
 # Authentication
-1. `/api/v1/auth_token/<username>`
+1. `/api/v1/auth_token/<userid>`
     * GET (\*\*): (for getting auth\_token)
         - in: password
         - out:

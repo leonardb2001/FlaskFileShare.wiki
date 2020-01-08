@@ -20,7 +20,7 @@ This API grants every user reading access to all resources of all users and writ
 
 2. `/api/v1/users`
     * GET (\*\*): (with query parameter e. g. `/api/v1/users?username=tommy&email=tommy@gmail.com&userid=9e32f25dab6c4d7f8bd54a4bfba9ccd9` for search, think about pagination)
-        - in: userid/username?, auth_token
+        - in: auth_token
         - out:
             - `200` with JSON list if users (email, username) if auth_token is valid
             - `401` else
@@ -31,7 +31,7 @@ This API grants every user reading access to all resources of all users and writ
             - `403` if username or email already taken
 3. `api/v1/users/<userid>`
     * DELETE (\*\*): (?)
-        - in: userid, password
+        - in: username, password
         - out:
             - `204` if password is valid for userid
             - `404` if username does not exist

@@ -73,6 +73,7 @@ This API grants every user reading access to all resources of all users and writ
 ## Status Codes
 GET
 - `200`: OK
+- `400`: bad request
 - `401`: unauthorized
 - `404`: not found
 

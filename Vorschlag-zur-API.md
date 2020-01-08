@@ -29,6 +29,7 @@ This API grants every user reading access to all resources of all users and writ
         - in: username, password, email
         - out: 
             - `201` with userid
+            - `400`: if request does not specify username, password or email
             - `403` if username or email already taken
 3. `api/v1/users/<userid>`
     * DELETE (\*\*): (?)

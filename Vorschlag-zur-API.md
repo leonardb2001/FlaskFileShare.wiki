@@ -35,9 +35,9 @@ This API grants every user reading access to all resources of all users and writ
     * DELETE (\*\*): (?)
         - in: username, password
         - out:
-            - `204` if password is valid for userid
-            - `404` if username does not exist
-            - `401` else
+            - `401` if credentials are wrong
+            - `404` if userid does not exist
+            - `204` on success
 
 # File Resource
 

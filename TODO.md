@@ -34,7 +34,7 @@
     - [ ] deleting a file
 
 # Frontend
-- [ ] create plan of different frontend routes
+- [X] create plan of different frontend routes
 - [ ] create components with [MaterialUI](https://material-ui.com/) for:
     - [ ] login
     - [ ] profile
@@ -43,5 +43,5 @@
     - [ ] uploading new files
     - [ ] registering
     - ...
-- [ ] make redux-resource "pipeline" work
+- [X] make redux-resource "pipeline" work
 - [ ] how to display files (.pdf, .mp4, ...)?

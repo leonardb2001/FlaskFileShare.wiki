@@ -23,6 +23,7 @@ This API grants every user reading access to all resources of all users and writ
         - in: auth_token
         - out:
             - `200` with JSON list if users (email, username) if auth_token is valid
+            - `400` if there is no query parameter
             - `401` else
     * POST (\*):
         - in: username, password, email

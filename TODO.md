@@ -1,6 +1,6 @@
 # Maintenance
-- [ ] automate installation of backend dependencies (e. g. with requirements.txt)
-- [ ] write new instructions in `backend/README.md`
+- [X] automate installation of backend dependencies (e. g. with requirements.txt)
+- [X] write new instructions in `backend/README.md`
 - [ ] find a better name for our project :)
 - [ ] create repo-badges
 

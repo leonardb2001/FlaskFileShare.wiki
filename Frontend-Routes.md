@@ -2,7 +2,7 @@
 - `/login`: login screen (sign in)
 - `/register`: register new account (sign up)
 - `/user-search/<search text>` (protected): shows results of user search
-- `/users/username` (protected): shows files of user (with special function if it's the username of the user that is logged in)
-- `/users/username/<path/to/folder>` (protected): shows files in that folder
-- `/users/username/<path/to/file>` (protected): shows file preview
+- `/users/<username>` (protected): shows files of user (with special function if it's the username of the user that is logged in)
+- `/users/<username>/<path/to/folder>` (protected): shows files in that folder
+- `/users/<username>/<path/to/file>` (protected): shows file preview
 - `/upload` (protected): upload site for new files

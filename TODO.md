@@ -41,6 +41,7 @@
 - [ ] create an Upload component
 
 ### Frontend 2 (Oliver)
+- [ ] connect frontend to test backend
 - [ ] how do real file get saved on the backend
 - [ ] make redux "interface" easier to use (actionCreators, real parameters in saga)
 - [ ] create component for an overview over user account/files

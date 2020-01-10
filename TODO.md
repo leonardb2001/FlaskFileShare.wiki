@@ -1,8 +1,8 @@
 ### Flask Password Authentication
-- [ ] create function for salting and hashing passwords (with library like `py-bcrypt`)
+- [ ] create function for salting and hashing passwords (with library like [py-bcrypt](https://pypi.org/project/bcrypt/))
 - [ ] look at [flask_httpauth](https://flask-httpauth.readthedocs.io/en/latest/)
 - [ ] use `HTTPBasicAuth` for password authentication (example in `test.py`)
-- [ ] create function for `login.verify_password` decorator
+- [ ] create function for `login.verify_password` [decorator](https://www.python-course.eu/python3_decorators.php)
 
 ### Flask Token Authentication
 - [ ] create function for generating new [JWTs](https://jwt.io/)

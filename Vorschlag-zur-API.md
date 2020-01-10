@@ -41,7 +41,7 @@ This API grants every user reading access to all resources of all users and writ
 
 # File Resource
 
-4. `/api/v1/users/<user-id>/files`
+4. `/api/v1/files`
     * GET (\*\*):
         - in: auth_token
         - out:
@@ -55,7 +55,7 @@ This API grants every user reading access to all resources of all users and writ
             - `404` if username does not exist
             - `401` else
 
-5. `/api/v1/users/<userid>/files/<file_id>`
+5. `/api/v1/files/<file_id>`
     * GET (\*\*):
         - in: auth_token
         - out:

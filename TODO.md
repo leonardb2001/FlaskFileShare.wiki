@@ -23,12 +23,16 @@
 - [ ] [create unittests (for example like [so](https://flask.palletsprojects.com/en/0.12.x/testing/))]
 
 ### Database (Leonard)
-- [ ] create User and File classes (outside of database code)
-- [ ] create function for generating new UUIDs (outside of database code)
 - [ ] create function to insert (enough) test data into database
 - [ ] put all database code into separate directory (new package?)
+- [ ] test all database functions manually
+- [ ] how do real files get saved and retrieved on the backend?
 - [ ] deal with SQL injections
 - [ ] [unit test the database package]
+
+### Backend Bonus
+- [ ] create User and File classes (outside of database code)
+- [ ] create function for generating new UUIDs (outside of database code)
 
 ### Frontend 1 (Benni)
 - [ ] read a [react tutorial](https://reactjs.org/tutorial/tutorial.html) and a [MaterialUI Tutorial](https://www.freecodecamp.org/news/meet-your-material-ui-your-new-favorite-user-interface-library-6349a1c88a8c/)
@@ -38,6 +42,7 @@
 - [ ] create an Upload component
 
 ### Frontend 2 (Oliver)
+- [ ] how do real file get saved on the backend
 - [ ] make redux "interface" easier to use (actionCreators, real parameters in saga)
 - [ ] create component for an overview over user account/files
 - [ ] create File view component
@@ -45,3 +50,9 @@
 - [ ] connect frontend to real backend
 - [ ] test frontend with bad "internet connection"
 - [ ] deal with upload of file together with metadata
+
+### Bonus
+- [ ] find a better name for the project
+- [ ] deal with SQL injection prevention
+- [ ] implement email confirmation
+- [ ] work on ways to extend user profile (profile picture, info/description, ...)

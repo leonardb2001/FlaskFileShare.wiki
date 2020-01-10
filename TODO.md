@@ -1,0 +1,47 @@
+### Flask Password Authentication
+- [ ] create function for salting and hashing passwords (with library like `py-bcrypt`)
+- [ ] look at [flask_httpauth](https://flask-httpauth.readthedocs.io/en/latest/)
+- [ ] use `HTTPBasicAuth` for password authentication (example in `test.py`)
+- [ ] create function for `login.verify_password` decorator
+
+### Flask Token Authentication
+- [ ] create function for generating new [JWTs](https://jwt.io/)
+- [ ] look at [flask_httpauth](https://flask-httpauth.readthedocs.io/en/latest/)
+- [ ] use `HTTPTokenAuth` for token authentication (example in `test.py`)
+- [ ] create function for `auth.verify_token` [decorator](https://www.python-course.eu/python3_decorators.php)
+
+### User Routes
+- [ ] have a look at a [Flask REST API Tutorial](https://blog.miguelgrinberg.com/post/designing-a-restful-api-with-python-and-flask)
+- [ ] create functions for all routes dealing with users
+- [ ] test your API e. g. with `curl` in the command line (example in `test.py`)
+- [ ] [create unittests (for example like [so](https://flask.palletsprojects.com/en/0.12.x/testing/))]
+
+### File Routes
+- [ ] have a look at a [Flask REST API Tutorial](https://blog.miguelgrinberg.com/post/designing-a-restful-api-with-python-and-flask)
+- [ ] create functions for all routes dealing with files
+- [ ] test your API e. g. with `curl` in the command line (example in `test.py`)
+- [ ] [create unittests (for example like [so](https://flask.palletsprojects.com/en/0.12.x/testing/))]
+
+### Database (Leonard)
+- [ ] create User and File classes (outside of database code)
+- [ ] create function for generating new UUIDs (outside of database code)
+- [ ] create function to insert (enough) test data into database
+- [ ] put all database code into separate directory (new package?)
+- [ ] deal with SQL injections
+- [ ] [unit test the database package]
+
+### Frontend 1 (Benni)
+- [ ] read a [react tutorial](https://reactjs.org/tutorial/tutorial.html) and a [MaterialUI Tutorial](https://www.freecodecamp.org/news/meet-your-material-ui-your-new-favorite-user-interface-library-6349a1c88a8c/)
+- [ ] create landing page (for Home component) with links for signing in (Login) and signing up (Register)
+- [ ] create Login component
+- [ ] create Register component
+- [ ] create an Upload component
+
+### Frontend 2 (Oliver)
+- [ ] make redux "interface" easier to use (actionCreators, real parameters in saga)
+- [ ] create component for an overview over user account/files
+- [ ] create File view component
+- [ ] organize backend directory structure
+- [ ] connect frontend to real backend
+- [ ] test frontend with bad "internet connection"
+- [ ] deal with upload of file together with metadata

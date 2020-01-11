@@ -39,7 +39,7 @@
 ### Frontend 1 (Benni)
 - [ ] read a [react tutorial](https://reactjs.org/tutorial/tutorial.html) and a [MaterialUI Tutorial](https://www.freecodecamp.org/news/meet-your-material-ui-your-new-favorite-user-interface-library-6349a1c88a8c/)
 - [ ] create landing page (for Home component) with links for signing in (Login) and signing up (Register)
-- [ ] create Login component
+- [ ] better desgin for Login component
 - [ ] create Register component
 - [ ] create an Upload component
 

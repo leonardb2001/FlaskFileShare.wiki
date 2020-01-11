@@ -43,13 +43,13 @@ This API grants every user reading access to all resources of all users and writ
 
 4. `/api/v1/files`
     * GET (\*\*):
-        - in: auth_token
+        - in: auth_token, userid as query parameter
         - out:
             - `200` with JSON [directory structure](https://github.com/leonardb2001/FlaskFileShare/wiki/How-to-transfer-the-directory-structure%3F) if auth_token is valid
-            - `404` if username does not exist
+            - `404` if userid does not exist
             - `401` else
     * POST (\*\*\*):
-        - in: auth_token, path, name, type (file or directory), (optionally) file binary
+        - in: auth_token, userid as query parameter, path, name, type (file or directory), (optionally) file binary
         - out:
             - `201` with json file object if username in route matches user that is trying to post and auth_token is valid
             - `404` if username does not exist

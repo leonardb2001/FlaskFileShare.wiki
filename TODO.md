@@ -45,8 +45,9 @@
 
 ### Frontend 2 (Oliver)
 - [X] connect frontend to test backend
-- [ ] include material ui into project
-- [ ] create navigation bar
+- [X] include material ui into project
+- [x] create navigation bar
+- [ ] set axios timeout/count
 - [ ] how do real file get saved on the backend
 - [ ] make redux "interface" easier to use (actionCreators, real parameters in saga)
 - [ ] create component for an overview over user account/files

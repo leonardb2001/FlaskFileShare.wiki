@@ -6,7 +6,7 @@
             "id": "<id>",                   /* automatically generated random string */
             "name": "<name>",
             "path": "<path>",               /* = parent folder path */
-            "type": "<'d'|'f'>",            /* 'd' for directory, 'f' for file */
+            "type": "<'d'|'f'|'r'>",            /* 'd' for directory, 'f' for file, 'r' for root */
             "children": ["<id>", ...]       /* not necessary if type is "file" */
         },
         ...
@@ -25,15 +25,25 @@ The tree:
 
     [
         {
+            "id": "nasldfin298n284r",
+            "name": "ROOT",
+            "path": "/",
+            "type": "r",
+            "children": [
+                "8wb302bsn28lsi20",
+                "n9an3l2kd8sna92n"
+            ]
+        },
+        {
             "id": "8wb302bsn28lsi20",
             "name": "Hinweise.pdf",
-            "path": "",
+            "path": "ROOT/",
             "type": "f"
         },
         {
             "id": "n9an3l2kd8sna92n",
             "name": "Mitschnitte",
-            "path": "",
+            "path": "ROOT/",
             "type": "d",
             "children": [
                 "9aw211j9abbslwei",     /* id of "Vorlesung1.mp4" */
@@ -43,13 +53,13 @@ The tree:
         {
             "id": "9aw211j9abbslwei",
             "name": "Vorlesung1.mp4",
-            "path": "Mitschnitte/",
+            "path": "ROOT/Mitschnitte/",
             "type": "f"
         },
         {
             "id": "0anvhd73g1dssu50",
             "name": "Vorlesung2.mp4",
-            "path": "Mitschnitte/",
+            "path": "ROOT/Mitschnitte/",
             "type": "f"
         }
     ]

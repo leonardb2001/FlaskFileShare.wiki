@@ -44,7 +44,7 @@
 - [ ] create an Upload component
 
 ### Frontend 2 (Oliver)
-- [ ] connect frontend to test backend
+- [X] connect frontend to test backend
 - [ ] include material ui into project
 - [ ] create navigation bar
 - [ ] how do real file get saved on the backend

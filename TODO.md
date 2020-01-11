@@ -44,15 +44,16 @@
 - [ ] create an Upload component
 
 ### Frontend 2 (Oliver)
+- [X] create redux/saga pipeline
 - [X] connect frontend to test backend
 - [X] include material ui into project
 - [x] create navigation bar
 - [ ] set axios timeout/count
 - [ ] how do real file get saved on the backend
-- [ ] make redux "interface" easier to use (actionCreators, real parameters in saga)
+- [X] make redux "interface" easier to use (actionCreators, real parameters in saga)
 - [ ] create component for an overview over user account/files
 - [ ] create File view component
-- [ ] organize backend directory structure
+- [ ] organize backend directory structure (tests)
 - [ ] connect frontend to real backend
 - [ ] test frontend with bad "internet connection"
 - [ ] deal with upload of file together with metadata

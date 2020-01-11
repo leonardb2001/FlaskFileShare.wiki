@@ -25,6 +25,9 @@
 ### Database (Leonard)
 - [ ] create User and File classes (outside of database code)
 - [ ] create function for generating new UUIDs (outside of database code)
+- [ ] append fileid to children list of parent when adding new file
+- [ ] delete files recursively when deleting an folder
+- [ ] delete fileid from parent's children when deleting a file
 - [ ] create function to insert (enough) test data into database
 - [ ] put all database code into separate directory (new package?)
 - [ ] test all database functions manually

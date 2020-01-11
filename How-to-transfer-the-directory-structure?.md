@@ -64,4 +64,4 @@ The tree:
 - database needs to be extended to store directories, too
 
 # Hints
-- `id` must at least be unique per user
+- `id` must at least be unique

@@ -53,7 +53,7 @@
 - [X] make redux "interface" easier to use (actionCreators, real parameters in saga)
 - [ ] create component for an overview over user account/files
 - [ ] create File view component
-- [ ] organize backend directory structure (tests)
+- [X] organize backend directory structure (tests)
 - [ ] connect frontend to real backend
 - [ ] test frontend with bad "internet connection"
 - [ ] deal with upload of file together with metadata

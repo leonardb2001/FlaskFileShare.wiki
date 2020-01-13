@@ -31,7 +31,7 @@
 - [ ] put all database code into separate directory (new package?)
 - [ ] test all database functions manually
 - [ ] how do real files get saved and retrieved on the backend?
-- [ ] deal with SQL injections
+- [X] deal with SQL injections
 - [ ] [unit test the database package]
 
 

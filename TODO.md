@@ -28,11 +28,11 @@
 - [ ] delete files recursively when deleting an folder
 - [ ] delete fileid from parent's children when deleting a file
 - [ ] create function to insert (enough) test data into database
-- [ ] put all database code into separate directory (new package?)
+- [X] put all database code into separate directory (new package?)
 - [ ] test all database functions manually
 - [ ] how do real files get saved and retrieved on the backend?
 - [X] deal with SQL injections
-- [ ] [unit test the database package]
+- [ ] unit test the database package
 
 
 ### Frontend 1 (Benni)
@@ -47,6 +47,7 @@
 - [X] connect frontend to test backend
 - [X] include material ui into project
 - [x] create navigation bar
+- [ ] unittest File and User
 - [ ] set axios timeout/count
 - [ ] how do real file get saved on the backend
 - [X] make redux "interface" easier to use (actionCreators, real parameters in saga)
@@ -59,6 +60,5 @@
 
 ### Bonus
 - [ ] find a better name for the project
-- [ ] deal with SQL injection prevention
 - [ ] implement email confirmation
 - [ ] work on ways to extend user profile (profile picture, info/description, ...)

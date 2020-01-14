@@ -12,7 +12,7 @@ This API grants every user reading access to all resources of all users and writ
     * GET (\*\*): (for getting auth\_token)
         - in: username, password
         - out:
-            - `200` with JSON auth_token if credentials are valid
+            - `200` with JSON with auth_token, userid, email, username if credentials are valid
             - `404` if user does not exist
             - `401` else
 

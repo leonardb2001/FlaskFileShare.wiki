@@ -10,7 +10,7 @@
 - [ ] use `HTTPTokenAuth` for token authentication (example in `test.py`)
 - [ ] create function for `auth.verify_token` [decorator](https://www.python-course.eu/python3_decorators.php)
 
-### User Routes
+### User Routes (Clemens)
 - [ ] have a look at a [Flask REST API Tutorial](https://blog.miguelgrinberg.com/post/designing-a-restful-api-with-python-and-flask)
 - [ ] create functions for all routes dealing with users
 - [ ] test your API e. g. with `curl` in the command line (example in `test.py`)

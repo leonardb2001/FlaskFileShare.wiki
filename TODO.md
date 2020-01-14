@@ -27,7 +27,7 @@
 - [ ] append fileid to children list of parent when adding new file
 - [ ] delete files recursively when deleting an folder
 - [ ] delete fileid from parent's children when deleting a file
-- [ ] create function to insert (enough) test data into database
+- [X] create function to insert (enough) test data into database
 - [X] put all database code into separate directory (new package?)
 - [ ] test all database functions manually
 - [ ] how do real files get saved and retrieved on the backend?

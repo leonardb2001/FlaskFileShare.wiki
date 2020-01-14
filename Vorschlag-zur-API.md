@@ -32,7 +32,7 @@ This API grants every user reading access to all resources of all users and writ
             - `400`: if request does not specify username, password or email
             - `403` if username or email already taken
 3. `api/v1/users/<userid>`
-    * DELETE (\*\*): (?)
+    * DELETE (\*\*):
         - in: username, password
         - out:
             - `401` if credentials are wrong

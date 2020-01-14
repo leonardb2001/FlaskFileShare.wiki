@@ -12,13 +12,13 @@
 
 ### User Routes (Clemens)
 - [ ] have a look at a [Flask REST API Tutorial](https://blog.miguelgrinberg.com/post/designing-a-restful-api-with-python-and-flask)
-- [ ] create functions for all routes dealing with users
+- [ ] create functions for all routes dealing with users ([Vorschlag zur API](https://github.com/leonardb2001/FlaskFileShare/wiki/Vorschlag-zur-API))
 - [ ] test your API e. g. with `curl` in the command line (example in `testserver.py`)
 - [ ] [create unittests (for example like [so](https://flask.palletsprojects.com/en/0.12.x/testing/))]
 
 ### File Routes (Jan) 
 - [ ] have a look at a [Flask REST API Tutorial](https://blog.miguelgrinberg.com/post/designing-a-restful-api-with-python-and-flask)
-- [ ] create functions for all routes dealing with files
+- [ ] create functions for all routes dealing with files ([Vorschlag zur API](https://github.com/leonardb2001/FlaskFileShare/wiki/Vorschlag-zur-API))
 - [ ] test your API e. g. with `curl` in the command line (example in `testserver.py`)
 - [ ] [create unittests (for example like [so](https://flask.palletsprojects.com/en/0.12.x/testing/))]
 

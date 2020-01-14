@@ -1,25 +1,25 @@
 ### Flask Password Authentication
 - [ ] create function for salting and hashing passwords (with library like [py-bcrypt](https://pypi.org/project/bcrypt/))
 - [ ] look at [flask_httpauth](https://flask-httpauth.readthedocs.io/en/latest/)
-- [ ] use `HTTPBasicAuth` for password authentication (example in `test.py`)
+- [ ] use `HTTPBasicAuth` for password authentication (example in `testserver.py`)
 - [ ] create function for `login.verify_password` [decorator](https://www.python-course.eu/python3_decorators.php)
 
 ### Flask Token Authentication
 - [ ] create function for generating new [JWTs](https://jwt.io/)
 - [ ] look at [flask_httpauth](https://flask-httpauth.readthedocs.io/en/latest/)
-- [ ] use `HTTPTokenAuth` for token authentication (example in `test.py`)
+- [ ] use `HTTPTokenAuth` for token authentication (example in `testserver.py`)
 - [ ] create function for `auth.verify_token` [decorator](https://www.python-course.eu/python3_decorators.php)
 
 ### User Routes (Clemens)
 - [ ] have a look at a [Flask REST API Tutorial](https://blog.miguelgrinberg.com/post/designing-a-restful-api-with-python-and-flask)
 - [ ] create functions for all routes dealing with users
-- [ ] test your API e. g. with `curl` in the command line (example in `test.py`)
+- [ ] test your API e. g. with `curl` in the command line (example in `testserver.py`)
 - [ ] [create unittests (for example like [so](https://flask.palletsprojects.com/en/0.12.x/testing/))]
 
 ### File Routes (Jan) 
 - [ ] have a look at a [Flask REST API Tutorial](https://blog.miguelgrinberg.com/post/designing-a-restful-api-with-python-and-flask)
 - [ ] create functions for all routes dealing with files
-- [ ] test your API e. g. with `curl` in the command line (example in `test.py`)
+- [ ] test your API e. g. with `curl` in the command line (example in `testserver.py`)
 - [ ] [create unittests (for example like [so](https://flask.palletsprojects.com/en/0.12.x/testing/))]
 
 ### Database (Leonard)

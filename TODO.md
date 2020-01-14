@@ -9,6 +9,7 @@
 - [ ] look at [flask_httpauth](https://flask-httpauth.readthedocs.io/en/latest/)
 - [ ] use `HTTPTokenAuth` for token authentication (example in `testserver.py`)
 - [ ] create function for `auth.verify_token` [decorator](https://www.python-course.eu/python3_decorators.php)
+- [ ] create GET `/api/v1/auth_token` route
 
 ### User Routes (Clemens)
 - [ ] have a look at a [Flask REST API Tutorial](https://blog.miguelgrinberg.com/post/designing-a-restful-api-with-python-and-flask)

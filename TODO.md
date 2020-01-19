@@ -62,5 +62,6 @@
 ### Bonus
 - [ ] find a better name for the project
 - [ ] how to authenticate both with email or username?
-- [ ] implement email confirmation
+- [ ] implement email verification
+- [ ] implement password reset/change
 - [ ] work on ways to extend user profile (profile picture, info/description, ...)

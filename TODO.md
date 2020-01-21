@@ -25,14 +25,15 @@
 
 ### Database (Leonard)
 - [X] create User and File classes (outside of database code)
-- [ ] append fileid to children list of parent when adding new file (obsolete)
+- [ ] ~append fileid to children list of parent when adding new file~ (obsolete)
 - [X] delete files recursively when deleting an folder
-- [ ] delete fileid from parent's children when deleting a file (obsolete)
+- [ ] ~delete fileid from parent's children when deleting a file~ (obsolete)
 - [X] create function to insert (enough) test data into database
 - [X] put all database code into separate directory (new package?)
-- [ ] test all database functions manually
-- [ ] how do real files get saved and retrieved on the backend?
 - [X] deal with SQL injections
+- [ ] test all database functions manually
+- [ ] test, improve and integrate the new sql code in `doc/ffs.sql` (database branch)
+- [ ] how do real files get saved and retrieved on the backend?
 - [ ] unit test the database package
 
 

@@ -50,11 +50,12 @@
 - [X] include material ui into project
 - [x] create navigation bar
 - [ ] unittest File and User
+- [ ] use table in file view component
 - [ ] set axios timeout/count
 - [ ] how do real file get saved on the backend
 - [X] make redux "interface" easier to use (actionCreators, real parameters in saga)
 - [ ] create component for an overview over user account/files
-- [ ] create File view component
+- [X] create File view component
 - [X] organize backend directory structure (tests)
 - [ ] connect frontend to real backend
 - [ ] test frontend with bad "internet connection"
